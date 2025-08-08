@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #000;
+  overflow-x: hidden;
+}
+
+.fundo-animado {
+  height: 100vh;
+  background: linear-gradient(270deg, #0033cc, #0099ff, #0033cc);
+  background-size: 600% 600%;
+  animation: fundoMovimento 12s ease infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+@keyframes fundoMovimento {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.bolhas {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url('https://i.pinimg.com/736x/2e/02/12/2e0212cddd640ed1befb6f3438bc1959.jpg') repeat;
+  animation: bolhasSubindo 20s linear infinite;
+  opacity: 0.15;
+}
+
+@keyframes bolhasSubindo {
+  0% { background-position: 0 100%; }
+  100% { background-position: 0 0; }
+}
+
+.banner {
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 85%;
+  max-width: 1200px;
+  padding: 60px;
+  color: white;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.texto {
+  max-width: 600px;
+}
+.tenis {
+  background-color: #ffffff20;
+  padding: 10px 18px;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 28px;
+  display: inline-block;
+  box-shadow: 0 0 12px #007bff70;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.brilho {
+  font-size: 44px;
+  font-family: 'Orbitron', sans-serif;
+  position: relative;
+  animation: shine 5s infinite;
+}
+
+@keyframes shine {
+  0% { text-shadow: 0 0 10px #00ccff; }
+  50% { text-shadow: 0 0 20px #ffffff, 0 0 30px #00ccff; }
+  100% { text-shadow: 0 0 10px #00ccff; }
+}
+
+.texto p {
+  font-size: 18px;
+  margin: 15px 0 30px;
+}
+
+.botao {
+  background-color: white;
+  color: #0044cc;
+  padding: 12px 24px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+.botao:hover {
+  background-color: #e0e0e0;
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(255,255,255,0.5);
+}
+
+.card-img {
+  background: white;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+.tenis {
+  height: 250px;
+  display: block;
+  border-radius: 12px;
+  animation: flutuar 3s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@media (max-width: 768px) {
+  .banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .card-img {
+    margin-top: 30px;
+  }
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9;
+}
